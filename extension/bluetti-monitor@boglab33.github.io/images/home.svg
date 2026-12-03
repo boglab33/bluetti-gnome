@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Original illustration of a home battery system (not a product photo). -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6067"/><stop offset="1" stop-color="#2a2e33"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272c"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10213a"/><stop offset="1" stop-color="#07101d"/></linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.9"><stop offset="0" stop-color="#5eead4" stop-opacity=".35"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="20" y="6" width="88" height="116" rx="6" fill="#000" opacity=".12"/>
+  <rect x="28" y="8" width="72" height="110" rx="10" fill="url(#body)" stroke="#16191c" stroke-width="2"/>
+  <rect x="32" y="11" width="64" height="4" rx="2" fill="#fff" opacity=".09"/>
+  <rect x="36" y="20" width="56" height="90" rx="6" fill="url(#panel)"/>
+  <rect x="42" y="26" width="44" height="22" rx="3" fill="url(#screen)" stroke="#2f3e52" stroke-width="1"/><rect x="42" y="26" width="44" height="22" rx="3" fill="url(#glow)"/><rect x="46" y="30" width="14" height="4" rx="1" fill="#5eead4"/><rect x="46" y="37" width="29" height="2.5" rx="1" fill="#34d399" opacity=".75"/><rect x="76" y="30" width="6" height="9" rx="1" fill="none" stroke="#5eead4" stroke-width="1"/><rect x="77" y="34" width="4" height="4" fill="#5eead4"/>
+  <rect x="62" y="56" width="4" height="44" rx="2" fill="#5eead4" opacity=".85"/>
+  <rect x="62" y="56" width="4" height="44" rx="2" fill="url(#glow)"/>
+  <g fill="#3a3f45"><rect x="44" y="60" width="12" height="2" rx="1"/><rect x="44" y="66" width="12" height="2" rx="1"/><rect x="44" y="72" width="12" height="2" rx="1"/><rect x="72" y="60" width="12" height="2" rx="1"/><rect x="72" y="66" width="12" height="2" rx="1"/><rect x="72" y="72" width="12" height="2" rx="1"/></g>
+  <circle cx="78" cy="98" r="4.5" fill="#2a2e33" stroke="#5eead4" stroke-width="1.4"/><path d="M78 96v2.4" stroke="#5eead4" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

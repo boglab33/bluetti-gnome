@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Original illustration of a compact portable power station (not a product photo). -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6067"/><stop offset="1" stop-color="#2a2e33"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272c"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10213a"/><stop offset="1" stop-color="#07101d"/></linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.9"><stop offset="0" stop-color="#5eead4" stop-opacity=".35"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="64" cy="112" rx="46" ry="5" fill="#000" opacity=".22"/>
+  <path d="M36 48V32a11 11 0 0 1 11-11h34a11 11 0 0 1 11 11v16" fill="none" stroke="#22262a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M36 48V32a11 11 0 0 1 11-11h34a11 11 0 0 1 11 11v16" fill="none" stroke="#7a8188" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+  <rect x="16" y="42" width="96" height="66" rx="13" fill="url(#body)" stroke="#16191c" stroke-width="2"/>
+  <rect x="20" y="45" width="88" height="5" rx="2.5" fill="#fff" opacity=".09"/>
+  <rect x="24" y="54" width="80" height="46" rx="7" fill="url(#panel)"/>
+  <rect x="30" y="59" width="34" height="19" rx="3" fill="url(#screen)" stroke="#2f3e52" stroke-width="1"/><rect x="30" y="59" width="34" height="19" rx="3" fill="url(#glow)"/><rect x="34" y="63" width="11" height="4" rx="1" fill="#5eead4"/><rect x="34" y="70" width="22" height="2.5" rx="1" fill="#34d399" opacity=".75"/><rect x="54" y="63" width="6" height="9" rx="1" fill="none" stroke="#5eead4" stroke-width="1"/><rect x="55" y="67" width="4" height="4" fill="#5eead4"/>
+  <circle cx="95" cy="66" r="4.5" fill="#2a2e33" stroke="#5eead4" stroke-width="1.4"/><path d="M95 64v2.4" stroke="#5eead4" stroke-width="1.2" stroke-linecap="round"/>
+  <g transform="translate(30 83)"><rect width="14" height="13" rx="3.5" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/><rect x="4" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><rect x="8.2" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><circle cx="7" cy="10" r="1" fill="#3d434a"/></g> <g transform="translate(48 83)"><rect width="14" height="13" rx="3.5" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/><rect x="4" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><rect x="8.2" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><circle cx="7" cy="10" r="1" fill="#3d434a"/></g>
+  <rect x="70" y="84" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="70" y="90" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="80" y="84" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="80" y="90" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/>
+  <circle cx="95" cy="89" r="3" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/>
+</svg>

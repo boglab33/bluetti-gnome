@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="bluetti-monitor">
+  <schema id="org.gnome.shell.extensions.bluetti-monitor" path="/org/gnome/shell/extensions/bluetti-monitor/">
+    <key name="device-address" type="s">
+      <default>''</default>
+      <summary>Bluetooth address of the power station</summary>
+      <description>Empty: use the first supported Bluetti power station found nearby.</description>
+    </key>
+    <key name="device-model" type="s">
+      <default>''</default>
+      <summary>Model of the power station, e.g. AC200PL</summary>
+    </key>
+    <key name="interval" type="u">
+      <range min="2" max="600"/>
+      <default>3</default>
+      <summary>Seconds between updates</summary>
+    </key>
+    <key name="keep-connected" type="b">
+      <default>true</default>
+      <summary>Keep the Bluetooth connection open between updates</summary>
+      <description>Faster updates, but the BLUETTI phone app cannot connect meanwhile.</description>
+    </key>
+    <key name="show-power" type="b">
+      <default>true</default>
+      <summary>Show input and output power in the top bar</summary>
+    </key>
+    <key name="download-photo" type="b">
+      <default>false</default>
+      <summary>Show the official product photo</summary>
+      <description>Downloads the model's photo once from BLUETTI's web shop (bluettipower.com / bluettipower.eu) and caches it. Off: a built-in illustration.</description>
+    </key>
+    <key name="custom-image" type="s">
+      <default>''</default>
+      <summary>Picture shown in the menu</summary>
+      <description>Path to an image file. Empty: a built-in illustration for the model.</description>
+    </key>
+    <key name="chart-range" type="u">
+      <range min="60" max="86400"/>
+      <default>3600</default>
+      <summary>Time span of the history chart, in seconds</summary>
+    </key>
+    <key name="backend" type="s">
+      <choices>
+        <choice value="builtin"/>
+        <choice value="daemon"/>
+      </choices>
+      <default>'builtin'</default>
+      <summary>Where the data comes from</summary>
+      <description>builtin: the extension talks to the power station over Bluetooth. daemon: the separate bluetti-monitor service (needed for encrypted models).</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Original illustration of a large portable power station (not a product photo). -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6067"/><stop offset="1" stop-color="#2a2e33"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272c"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10213a"/><stop offset="1" stop-color="#07101d"/></linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.9"><stop offset="0" stop-color="#5eead4" stop-opacity=".35"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="64" cy="112" rx="54" ry="5" fill="#000" opacity=".22"/>
+  <rect x="9" y="26" width="110" height="82" rx="12" fill="url(#body)" stroke="#16191c" stroke-width="2"/>
+  <rect x="13" y="29" width="102" height="5" rx="2.5" fill="#fff" opacity=".09"/>
+  <rect x="18" y="31" width="26" height="6" rx="3" fill="#16191c"/>
+  <rect x="84" y="31" width="26" height="6" rx="3" fill="#16191c"/>
+  <rect x="17" y="42" width="94" height="58" rx="7" fill="url(#panel)"/>
+  <rect x="23" y="48" width="40" height="22" rx="3" fill="url(#screen)" stroke="#2f3e52" stroke-width="1"/><rect x="23" y="48" width="40" height="22" rx="3" fill="url(#glow)"/><rect x="27" y="52" width="13" height="4" rx="1" fill="#5eead4"/><rect x="27" y="59" width="26" height="2.5" rx="1" fill="#34d399" opacity=".75"/><rect x="53" y="52" width="6" height="9" rx="1" fill="none" stroke="#5eead4" stroke-width="1"/><rect x="54" y="56" width="4" height="4" fill="#5eead4"/>
+  <circle cx="101" cy="55" r="4.5" fill="#2a2e33" stroke="#5eead4" stroke-width="1.4"/><path d="M101 53v2.4" stroke="#5eead4" stroke-width="1.2" stroke-linecap="round"/>
+  <g fill="#3a3f45"><rect x="72" y="49" width="16" height="2" rx="1"/><rect x="72" y="54" width="16" height="2" rx="1"/><rect x="72" y="59" width="16" height="2" rx="1"/><rect x="72" y="64" width="16" height="2" rx="1"/></g>
+  <g transform="translate(23 78)"><rect width="14" height="13" rx="3.5" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/><rect x="4" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><rect x="8.2" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><circle cx="7" cy="10" r="1" fill="#3d434a"/></g> <g transform="translate(41 78)"><rect width="14" height="13" rx="3.5" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/><rect x="4" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><rect x="8.2" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><circle cx="7" cy="10" r="1" fill="#3d434a"/></g> <g transform="translate(59 78)"><rect width="14" height="13" rx="3.5" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/><rect x="4" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><rect x="8.2" y="3.5" width="1.8" height="5" rx=".9" fill="#3d434a"/><circle cx="7" cy="10" r="1" fill="#3d434a"/></g>
+  <rect x="80" y="79" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="80" y="85" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="90" y="79" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/> <rect x="90" y="85" width="7" height="3" rx="1" fill="#0d0f11" stroke="#3a3f45" stroke-width=".6"/>
+  <circle cx="103" cy="84" r="3.2" fill="#0d0f11" stroke="#3a3f45" stroke-width=".8"/>
+</svg>

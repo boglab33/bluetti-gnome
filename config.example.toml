@@ -1,0 +1,6 @@
+# Bluetti monitor daemon configuration
+address = "AA:BB:CC:DD:EE:FF"   # BLE MAC of the power station (bluetoothctl devices)
+model = "AC200PL"               # model prefix of the BLE name
+interval = 5                    # seconds between poll starts (a read takes ~4 s)
+encryption = false              # true for newer encrypted models (read-only then)
+# capacity_wh = 2048            # override battery capacity for the time estimate

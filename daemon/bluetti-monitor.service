@@ -1,0 +1,17 @@
+[Unit]
+Description=Bluetti power station monitor (BLE -> D-Bus)
+# Start with every GNOME login and stop at logout: the session bus it
+# publishes on lives only as long as the graphical session.
+PartOf=graphical-session.target
+After=graphical-session.target bluetooth.target
+Wants=bluetooth.target
+
+[Service]
+Type=dbus
+BusName=io.github.BluettiMonitor
+ExecStart=%h/.local/lib/bluetti-monitor/venv/bin/python %h/.local/lib/bluetti-monitor/bluetti_monitor.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

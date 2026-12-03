@@ -1,0 +1,11 @@
+{
+  "uuid": "bluetti-monitor@boglab33.github.io",
+  "name": "Bluetti Monitor",
+  "description": "Battery level, input and output power of a Bluetti power station in the top bar, read directly over Bluetooth LE (BlueZ), no cloud or account.\n\nThe menu shows an animated power-flow diagram, a history chart (15 min / 1 h / 24 h) and switches for the AC and DC/USB outputs.\n\nWorks with Bluetti models without BLE encryption (AC200PL, AC200M, AC300, AC500, EB3A, EP500 and others). The station accepts one Bluetooth connection at a time, so the BLUETTI app cannot connect while the extension stays connected (configurable).\n\nUnofficial, not affiliated with BLUETTI.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/boglab33/bluetti-gnome",
+  "settings-schema": "org.gnome.shell.extensions.bluetti-monitor",
+  "version-name": "1.0"
+}
