@@ -1,4 +1,6 @@
-# Bluetti Monitor for GNOME
+# <img src="docs/icon.png" width="40" align="top"> Bluetti Monitor for GNOME
+
+[Install from extensions.gnome.org](https://extensions.gnome.org/extension/12147/bluetti-monitor/) (in review) · [Download the zip](https://github.com/boglab33/bluetti-gnome/releases/latest)
 
 A GNOME Shell top-bar indicator for a Bluetti power station. It talks to the station directly over
 Bluetooth LE, through BlueZ. No cloud, no account, no extra services.
